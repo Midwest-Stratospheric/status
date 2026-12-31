@@ -16,10 +16,6 @@
 
 name: Update Template CI
 on:
-  schedule:
-    - cron: "0 0 * * *"
-  repository_dispatch:
-    types: [update_template]
   workflow_dispatch:
 permissions:
   contents: write
@@ -31,6 +27,7 @@ concurrency:
 jobs:
   release:
     name: Build
+    if: false # Preserve customized workflows and their write permissions
     runs-on: ubuntu-latest
     env:
       GH_APP_PRIVATE_KEY: ${{ secrets.GH_APP_PRIVATE_KEY }}

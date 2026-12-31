@@ -80,6 +80,7 @@ sites:
     url: https://www.midwestsds.com/
     expectedStatusCodes:
       - 301
+    maxRedirects: 0
 
 status-website:
   cname: status.aerostratospheric.com
