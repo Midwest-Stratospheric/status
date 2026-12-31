@@ -1,0 +1,97 @@
+# Aerostratospheric System Status
+# Upptime configuration: https://upptime.js.org/docs/configuration
+owner: Midwest-Stratospheric
+repo: status
+
+sites:
+  - name: Website
+    url: https://www.aerostratospheric.com/
+  - name: Help Desk
+    url: https://www.aerostratospheric.com/contact/
+  - name: Member sign in
+    url: https://www.aerostratospheric.com/member/login.php
+  - name: Join
+    url: https://www.aerostratospheric.com/member/join.php
+  - name: xPlorer
+    url: https://www.aerostratospheric.com/explorer.html
+  - name: Data Hub
+    url: https://www.aerostratospheric.com/msds-data-hub.html
+  - name: Ground weather feed
+    url: https://www.aerostratospheric.com/data/ground/ground.php
+  - name: Store
+    url: https://www.aerostratospheric.com/store.html
+  - name: Knowledge Base
+    url: https://www.aerostratospheric.com/contact/knowledgebase.php
+  - name: Support subdomain
+    url: https://support.aerostratospheric.com/
+    expectedStatusCodes:
+      - 200
+      - 301
+      - 302
+  - name: Recruit subdomain
+    url: https://recruit.aerostratospheric.com/
+    expectedStatusCodes:
+      - 200
+      - 301
+      - 302
+  - name: Data subdomain
+    url: https://data.aerostratospheric.com/
+    expectedStatusCodes:
+      - 200
+      - 301
+      - 302
+  - name: Research subdomain
+    url: https://research.aerostratospheric.com/
+    expectedStatusCodes:
+      - 200
+      - 301
+      - 302
+  - name: Learn subdomain
+    url: https://learn.aerostratospheric.com/
+    expectedStatusCodes:
+      - 200
+      - 301
+      - 302
+  - name: Store subdomain
+    url: https://store.aerostratospheric.com/
+    expectedStatusCodes:
+      - 200
+      - 301
+      - 302
+  - name: Account subdomain
+    url: https://account.aerostratospheric.com/
+    expectedStatusCodes:
+      - 200
+      - 301
+      - 302
+  - name: Join subdomain
+    url: https://join.aerostratospheric.com/
+    expectedStatusCodes:
+      - 200
+      - 301
+      - 302
+  - name: Community subdomain
+    url: https://community.aerostratospheric.com/
+    expectedStatusCodes:
+      - 200
+      - 301
+      - 302
+  - name: Old domain forward
+    url: https://www.midwestsds.com/
+    expectedStatusCodes:
+      - 301
+
+status-website:
+  cname: status.aerostratospheric.com
+  name: Aerostratospheric System Status
+  logoUrl: https://www.aerostratospheric.com/aero.svg
+  favicon: https://www.aerostratospheric.com/favicon.ico
+  introTitle: "**Aerostratospheric System Status**"
+  introMessage: Live availability of the Aerostratospheric website, member accounts, xPlorer, Data Hub, Help Desk, Knowledge Base, Store, and subdomains. Checks run every 5 minutes on GitHub Actions. Visit [Aerostratospheric](https://www.aerostratospheric.com/).
+  navbar:
+    - title: Status
+      href: /
+    - title: Aerostratospheric
+      href: https://www.aerostratospheric.com/
+    - title: GitHub
+      href: https://github.com/$OWNER/$REPO
