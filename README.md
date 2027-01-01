@@ -7,3 +7,9 @@ This repository runs [Upptime](https://upptime.js.org), a free, open source upti
 Configuration lives in [.upptimerc.yml](.upptimerc.yml).
 
 Main site: https://www.aerostratospheric.com/
+
+
+## Related Aerostratospheric pages
+
+- [System status on aerostratospheric.com](https://www.aerostratospheric.com/status.html)
+- [Incident and safety reporting SOP](https://www.aerostratospheric.com/sop-ops-009-incident-and-safety-reporting.html)
